@@ -1,6 +1,6 @@
 from pathlib import Path
 
-LINE = "By the end of 2027 humans ship better everyday apps, because the agent photo app auto-deletes the blurry duplicates and one of them was your mother's open eyes."
+LINE = "By 2027 humans ship better everyday apps because the agent photo app auto-deletes the blurry duplicates, and one was your mother's open eyes."
 
 
 def main():
